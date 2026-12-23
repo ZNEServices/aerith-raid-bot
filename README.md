@@ -1,2 +1,3 @@
-# aerith-raid-bot
-Very next-to-last codebase that Aerith used before getting shutdown
+# Original Aerith Raid Bot Source code
+# https://zne.breed.rip
+> Welp here it is. This was the very recent aerith raid bot source code, i dont think ive ever opensourced this even after the shutdown of aerith but yeah. This is a good source though
