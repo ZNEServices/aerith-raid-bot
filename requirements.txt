@@ -1,0 +1,7 @@
+discord.py[speed]>=2.7.0
+discord-vr
+psutil>=5.0.0
+python-dotenv>=1.0.1
+aiohttp[speedups]>=3.9.0
+aiomysql>=0.2.0
+loguru>=0.7.0
